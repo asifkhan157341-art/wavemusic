@@ -1,8 +1,8 @@
 export const WAVE_PLAYER_URL =
-  process.env.NEXT_PUBLIC_WAVE_APP_URL || "http://localhost:5173";
+  process.env.NEXT_PUBLIC_WAVE_APP_URL || "https://openwavemusic.vercel.app";
 
 export const WAVE_API_URL =
-  process.env.NEXT_PUBLIC_WAVE_API_URL || "http://localhost:3000";
+  process.env.NEXT_PUBLIC_WAVE_API_URL || "https://wave-music-server-omega.vercel.app";
 
 export const WAVE_ACCOUNT_URL = `${WAVE_PLAYER_URL}/account.html`;
 export const WAVE_DOWNLOAD_URL = "/download";

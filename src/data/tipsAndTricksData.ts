@@ -399,7 +399,7 @@ export const TIPS_SECTIONS: TipsSectionSpec[] = [
     ],
     cta: {
       label: "Open Wave Creator Studio",
-      href: "http://localhost:5173/upload-song",
+      href: "https://openwavemusic.vercel.app/upload-song",
       external: true,
       secondaryLabel: "Read IP Policy",
       secondaryHref: "/legal/intellectual-property-policy",
@@ -436,7 +436,7 @@ export const TIPS_SECTIONS: TipsSectionSpec[] = [
     },
     cta: {
       label: "Open Web Player Shortcuts",
-      href: "http://localhost:5173/keyboard-shortcuts",
+      href: "https://openwavemusic.vercel.app/keyboard-shortcuts",
       external: true,
       secondaryLabel: "Explore How Wave Works",
       secondaryHref: "/how-it-works",

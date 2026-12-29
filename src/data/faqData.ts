@@ -217,7 +217,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
           "Click the green Upload Song link in the Web Player footer to launch Wave Creator Studio in a new standalone tab (/upload-song). Sign in, pick attribution ('My Own Music' or 'Existing Artist Track'), add metadata and an HTTPS cover URL, attach your audio master, accept the upload policy, and publish.",
         link: {
           label: "Open Wave Creator Studio",
-          href: "http://localhost:5173/upload-song",
+          href: "https://openwavemusic.vercel.app/upload-song",
           external: true,
         },
       },
